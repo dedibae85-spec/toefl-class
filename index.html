@@ -1,7 +1,1087 @@
-echo "# toefl-class" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/dedibae85-spec/toefl-class.git
-git push -u origin main
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOEFL® ITP/PBT Prep Class — Universal London English School (ULES)</title>
+  <meta name="description" content="Portal belajar mandiri, kalkulator skor, latihan soal, e-book, dan video strategi TOEFL ITP/PBT resmi dari Universal London English School (ULES) Palopo." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            ules: {
+              navy: '#0f172a',
+              blue: '#1e3a8a',
+              emerald: '#059669',
+              gold: '#d97706'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .perspective-1000 { perspective: 1000px; }
+    .transform-style-3d { transform-style: preserve-3d; }
+    .backface-hidden { backface-visibility: hidden; }
+    .rotate-y-180 { transform: rotateY(180deg); }
+    
+    /* Custom Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 999px;
+      background: #cbd5e1;
+      outline: none;
+    }
+    .dark input[type="range"] { background: #334155; }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #1e3a8a;
+      cursor: pointer;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    }
+    .dark input[type="range"]::-webkit-slider-thumb { background: #3b82f6; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand -->
+        <a href="#" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-900 to-indigo-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
+            U
+          </div>
+          <div>
+            <span class="font-extrabold text-slate-900 dark:text-white tracking-tight block leading-none">ULES TOEFL® PREP</span>
+            <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Universal London English School</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600 dark:text-slate-300">
+          <a href="#strategi" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Materi & Strategi</a>
+          <a href="#kalkulator" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Kalkulator Skor</a>
+          <a href="#latihan" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Latihan & Vocab</a>
+          <a href="#pustaka" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Pustaka E-Book</a>
+          <a href="#video" class="hover:text-blue-700 dark:hover:text-blue-400 transition">Video Tips</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5">
+          <button id="themeToggle" aria-label="Ganti Tema" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+            <i data-lucide="moon" class="w-4 h-4 hidden dark:block"></i>
+            <i data-lucide="sun" class="w-4 h-4 block dark:hidden"></i>
+          </button>
+          <a href="https://toefl.dedibae.my.id" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">
+            <i data-lucide="award" class="w-4 h-4"></i>
+            <span>Daftar Prediction Test</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-blue-950 via-slate-900 to-slate-950 text-white py-16 sm:py-24">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#60a5fa_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/30 text-blue-300 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Akses Gratis Terbuka • Ekosistem Belajar ULES Palopo
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Kuasai Strategi <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-emerald-300">TOEFL® ITP / PBT</span> & Raih Skor Impianmu
+          </h1>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Portal pembelajaran mandiri lengkap dengan panduan struktur soal, simulasi hitung skor otomatis, latihan soal interaktif, *flashcards* kosakata akademik, serta koleksi e-book & video pembahasan.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#strategi" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm shadow-lg shadow-blue-600/25 transition">
+              <i data-lucide="book-open" class="w-4 h-4"></i>
+              <span>Mulai Belajar Sekarang</span>
+            </a>
+            <a href="#pustaka" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span>Unduh Modul & E-Book</span>
+            </a>
+          </div>
+          
+          <!-- Progress Bar Pribadi -->
+          <div class="pt-4 max-w-md">
+            <div class="flex justify-between text-xs text-slate-400 mb-1.5">
+              <span>Progres Belajar Mandiri Anda (Tersimpan di Browser)</span>
+              <span id="progressPercent" class="font-bold text-emerald-400">0%</span>
+            </div>
+            <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+              <div id="progressBar" class="h-full bg-gradient-to-r from-blue-500 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Target Score Planner Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-slate-900/90 border border-slate-700/80 rounded-2xl p-6 shadow-2xl backdrop-blur">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="font-bold text-lg text-white flex items-center gap-2">
+                <i data-lucide="target" class="w-5 h-5 text-amber-400"></i>
+                Target Score Planner
+              </h2>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 font-medium">Skala 310–677</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-4">Pilih target skor TOEFL PBT/ITP Anda untuk melihat estimasi minimal jawaban benar per bagian:</p>
+            
+            <div class="grid grid-cols-4 gap-2 mb-5">
+              <button onclick="setTargetPlan(450, this)" class="target-btn py-2 rounded-lg text-xs font-bold border border-slate-700 bg-slate-800 hover:border-amber-400 transition">450</button>
+              <button onclick="setTargetPlan(500, this)" class="target-btn py-2 rounded-lg text-xs font-bold border border-amber-400 bg-amber-500/20 text-amber-300 transition">500</button>
+              <button onclick="setTargetPlan(550, this)" class="target-btn py-2 rounded-lg text-xs font-bold border border-slate-700 bg-slate-800 hover:border-amber-400 transition">550</button>
+              <button onclick="setTargetPlan(600, this)" class="target-btn py-2 rounded-lg text-xs font-bold border border-slate-700 bg-slate-800 hover:border-amber-400 transition">600+</button>
+            </div>
+
+            <div id="targetPlanResult" class="space-y-3 bg-slate-950/70 p-4 rounded-xl border border-slate-800 text-sm">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <span>Siap mengukur kemampuan awal?</span>
+              <a href="https://toefl.dedibae.my.id" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-bold inline-flex items-center gap-1">
+                Ikuti Tes Resmi ULES <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 1: STRATEGI & STRUKTUR TES ==================== -->
+  <section id="strategi" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400">Kurikulum Inti TOEFL® PBT / ITP</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">3 Pilar Ujian & Strategi Pengerjaan</h2>
+      <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base mt-2">
+        Pahami struktur waktu, jumlah soal, serta teknik menjawab cepat untuk setiap bagian ujian. Tandai topik yang sudah Anda kuasai.
+      </p>
+    </div>
+
+    <!-- Section Tabs -->
+    <div class="flex flex-wrap justify-center gap-2 mb-8">
+      <button onclick="switchPillar('listening')" id="tab-listening" class="pillar-tab px-5 py-2.5 rounded-xl font-bold text-sm bg-blue-900 text-white shadow-sm transition">
+        1. Listening Comprehension (50 Soal)
+      </button>
+      <button onclick="switchPillar('structure')" id="tab-structure" class="pillar-tab px-5 py-2.5 rounded-xl font-bold text-sm bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">
+        2. Structure & Written Expression (40 Soal)
+      </button>
+      <button onclick="switchPillar('reading')" id="tab-reading" class="pillar-tab px-5 py-2.5 rounded-xl font-bold text-sm bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">
+        3. Reading Comprehension (50 Soal)
+      </button>
+    </div>
+
+    <!-- Pillar Content Container -->
+    <div id="pillarContent" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm">
+      <!-- Rendered via JS -->
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 2: KALKULATOR SKOR TOEFL ==================== -->
+  <section id="kalkulator" class="py-16 bg-slate-100/80 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Simulasi Konversi ETS</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Kalkulator Skor TOEFL® PBT / ITP</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm mt-2">
+          Geser jumlah jawaban benar pada masing-masing sesi untuk menghitung estimasi skor konversi dan skor total Anda secara otomatis.
+        </p>
+      </div>
+
+      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm grid md:grid-cols-12 gap-8 items-center">
+        <!-- Sliders -->
+        <div class="md:col-span-7 space-y-6">
+          <!-- Listening -->
+          <div>
+            <div class="flex justify-between text-sm font-bold mb-2">
+              <span>Section 1: Listening Comprehension</span>
+              <span class="text-blue-700 dark:text-blue-400"><span id="valListening">30</span> / 50 Benar (Skor: <span id="convListening">51</span>)</span>
+            </div>
+            <input type="range" id="rangeListening" min="0" max="50" value="30" class="w-full" oninput="calculateScore()">
+          </div>
+
+          <!-- Structure -->
+          <div>
+            <div class="flex justify-between text-sm font-bold mb-2">
+              <span>Section 2: Structure & Written Expression</span>
+              <span class="text-blue-700 dark:text-blue-400"><span id="valStructure">25</span> / 40 Benar (Skor: <span id="convStructure">49</span>)</span>
+            </div>
+            <input type="range" id="rangeStructure" min="0" max="40" value="25" class="w-full" oninput="calculateScore()">
+          </div>
+
+          <!-- Reading -->
+          <div>
+            <div class="flex justify-between text-sm font-bold mb-2">
+              <span>Section 3: Reading Comprehension</span>
+              <span class="text-blue-700 dark:text-blue-400"><span id="valReading">32</span> / 50 Benar (Skor: <span id="convReading">50</span>)</span>
+            </div>
+            <input type="range" id="rangeReading" min="0" max="50" value="32" class="w-full" oninput="calculateScore()">
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            <strong>Rumus Resmi ETS PBT:</strong> Jumlahkan ketiga skor konversi, bagi 3, lalu kalikan 10. Contoh: (51 + 49 + 50) ÷ 3 × 10 = <strong>500</strong>.
+          </div>
+        </div>
+
+        <!-- Score Display -->
+        <div class="md:col-span-5 bg-gradient-to-br from-blue-900 to-slate-900 text-white rounded-2xl p-6 text-center shadow-lg">
+          <span class="text-xs uppercase tracking-widest text-blue-300 font-bold">Estimasi Skor Total</span>
+          <div id="totalScoreDisplay" class="text-6xl font-extrabold my-3 tracking-tight text-amber-300">500</div>
+          <div id="cefrBadge" class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold mb-4">
+            Level CEFR: B1 (Intermediate)
+          </div>
+          <p id="scoreFeedback" class="text-xs text-slate-300 leading-relaxed mb-5">
+            Skor ini sudah memenuhi syarat kelulusan S1 di banyak perguruan tinggi dan seleksi administrasi dasar.
+          </p>
+          <a href="https://toefl.dedibae.my.id" target="_blank" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <span>Uji Skor Asli di Prediction Test ULES</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 3: LATIHAN INTERAKTIF & FLASHCARDS ==================== -->
+  <section id="latihan" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">Practice Makes Permanent</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Latihan Cepat & Vocab Flashcards</h2>
+      <p class="text-slate-600 dark:text-slate-400 text-sm mt-2">
+        Asah ketajaman analisis *Structure* dan kuasai kosakata akademik yang paling sering muncul di TOEFL ITP.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8">
+      <!-- Mini Structure & Written Expression Quiz -->
+      <div class="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm">
+        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+          <h3 class="font-bold text-lg flex items-center gap-2">
+            <i data-lucide="pen-tool" class="w-5 h-5 text-blue-600"></i>
+            Quick Drill: Structure & Written Expression
+          </h3>
+          <span id="quizCounter" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">Soal 1 / 5</span>
+        </div>
+
+        <div id="quizContainer" class="space-y-4">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Academic Vocabulary Flashcards -->
+      <div class="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+            <h3 class="font-bold text-lg flex items-center gap-2">
+              <i data-lucide="layers" class="w-5 h-5 text-emerald-600"></i>
+              400 Must-Have Words
+            </h3>
+            <span id="cardCounter" class="text-xs font-semibold text-slate-500">1 / 8</span>
+          </div>
+
+          <!-- Flip Card -->
+          <div onclick="flipCard()" class="cursor-pointer group my-4">
+            <div id="flashcardBox" class="min-h-[210px] rounded-2xl p-6 bg-gradient-to-br from-slate-900 to-blue-950 text-white flex flex-col items-center justify-center text-center shadow-md border border-slate-700 transition-all">
+              <span id="fcTag" class="text-[11px] uppercase tracking-widest text-amber-300 font-bold mb-2">Klik Kartu untuk Arti</span>
+              <h4 id="fcWord" class="text-3xl font-extrabold tracking-tight">Abundant</h4>
+              <p id="fcPhonetic" class="text-xs text-slate-400 mt-1">/əˈbʌndənt/ • Adjective</p>
+              <div id="fcBack" class="hidden mt-4 pt-4 border-t border-slate-700/80 space-y-2">
+                <p id="fcMeaning" class="text-base font-bold text-emerald-300">Melimpah, berlimpah-ruah (Plentiful)</p>
+                <p id="fcExample" class="text-xs text-slate-300 italic">"The region has abundant natural resources."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-3 pt-2">
+          <button onclick="prevCard()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-bold transition">
+            ← Sebelumnya
+          </button>
+          <button onclick="flipCard()" class="py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold transition">
+            Balik Kartu
+          </button>
+          <button onclick="nextCard()" class="flex-1 py-2.5 px-4 rounded-xl bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold transition">
+            Berikutnya →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 4: PUSTAKA DIGITAL & E-BOOK (JSON DRIVEN) ==================== -->
+  <section id="pustaka" class="py-16 bg-slate-100/80 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400">Digital Resource Hub</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Pustaka E-Book, Modul & Aplikasi TOEFL</h2>
+          <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">
+            Seluruh bahan ajar resmi kelas persiapan TOEFL ITP/PBT ULES. Unduh gratis untuk belajar mandiri.
+          </p>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full md:w-72">
+          <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-3 text-slate-400"></i>
+          <input type="text" id="resourceSearch" oninput="renderResources()" placeholder="Cari e-book atau modul..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap gap-2 mb-8" id="categoryFilters">
+        <button onclick="setResourceCategory('all', this)" class="cat-btn px-4 py-2 rounded-lg text-xs font-bold bg-blue-900 text-white transition">Semua Materi</button>
+        <button onclick="setResourceCategory('handbook', this)" class="cat-btn px-4 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">Handbook & Panduan</button>
+        <button onclick="setResourceCategory('ebook', this)" class="cat-btn px-4 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">E-Book & Vocabulary</button>
+        <button onclick="setResourceCategory('practice', this)" class="cat-btn px-4 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">Soal & Lembar Jawaban</button>
+        <button onclick="setResourceCategory('app', this)" class="cat-btn px-4 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition">Aplikasi PC & Android</button>
+      </div>
+
+      <!-- Resources Grid -->
+      <div id="resourcesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Populated from JSON config -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: VIDEO TIPS & PEMBAHASAN (JSON DRIVEN) ==================== -->
+  <section id="video" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">Video Learning</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Video Strategi & Tips TOEFL® ITP PBT</h2>
+      <p class="text-slate-600 dark:text-slate-400 text-sm mt-2">
+        Simak pembahasan trik menjawab soal Listening, Structure, dan Reading langsung dari layar ini.
+      </p>
+    </div>
+
+    <div id="videosGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Populated from JSON config -->
+    </div>
+  </section>
+
+  <!-- ==================== CTA BANNER & LEGALITAS ULES ==================== -->
+  <section class="py-14 bg-gradient-to-r from-blue-950 to-indigo-950 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-8 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            Lembaga Kursus & Pelatihan Resmi Terdaftar
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold">Butuh Sertifikat TOEFL® PBT Prediction atau Kelas Bimbingan Intensif?</h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            <strong>Universal London English School (ULES)</strong> menyelenggarakan TOEFL® PBT Prediction Test berstandar ETS untuk keperluan syarat wisuda, beasiswa, CPNS, BUMN, dan pemberkasan akademik lainnya (sesuai kebijakan instansi tujuan).
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://toefl.dedibae.my.id" target="_blank" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition">
+              <i data-lucide="file-check-2" class="w-4 h-4"></i>
+              <span>Daftar TOEFL Prediction Test</span>
+            </a>
+            <a href="https://wa.me/6285255889883?text=Halo%20Admin%20ULES%2C%20saya%20ingin%20bertanya%20tentang%20Kelas%20Persiapan%20TOEFL%20ITP%2FPBT." target="_blank" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Konsultasi Kelas via WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-4 bg-slate-900/80 border border-slate-700/80 rounded-2xl p-5 text-xs text-slate-300 space-y-2.5">
+          <p class="font-bold text-white text-sm">Universal London English School (ULES)</p>
+          <p class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> Kota Palopo, Sulawesi Selatan, Indonesia</p>
+          <p class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-amber-400 shrink-0"></i> ulesplp@gmail.com</p>
+          <p class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-amber-400 shrink-0"></i> +62 852-5588-9883</p>
+          <div class="pt-2 border-t border-slate-800 flex gap-3">
+            <a href="https://www.instagram.com/ulesplp/" target="_blank" class="text-blue-300 hover:underline">Instagram</a>
+            <span>•</span>
+            <a href="https://www.facebook.com/share/1CbC2eEHmQ/" target="_blank" class="text-blue-300 hover:underline">Facebook</a>
+            <span>•</span>
+            <a href="https://dedibae.my.id" target="_blank" class="text-blue-300 hover:underline">dedibae.my.id</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 Universal London English School (ULES) — <span class="text-slate-300 font-semibold">toeflclass.dedibae.my.id</span></p>
+      <p>TOEFL® and TOEFL ITP® are registered trademarks of ETS. This portal is an independent educational preparation resource by ULES.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== KONFIGURASI DATA JSON (EDIT LINK GOOGLE DRIVE DI SINI) ==================== -->
+  <script>
+    /**
+     * PANDUAN PENGISIAN LINK GOOGLE DRIVE:
+     * Cukup ganti nilai "url": "#" dengan link Google Drive masing-masing file/folder Anda.
+     * Pastikan izin berbagi file di Google Drive diset ke "Siapa saja yang memiliki link (Anyone with the link) -> Pelihat (Viewer)".
+     */
+    const ULES_RESOURCES_CONFIG = [
+      // --- KATEGORI: HANDBOOK & PANDUAN ---
+      {
+        id: "res-1",
+        title: "TOEFL® Overview & Struktur Ujian (Part 1)",
+        category: "handbook",
+        format: "PDF Modul",
+        size: "2.4 MB",
+        desc: "Pengenalan format Paper-Based Test (PBT) / ITP, pembagian waktu, dan aturan umum ruang ujian.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-2",
+        title: "TOEFL® Overview & Sistem Penilaian (Part 2)",
+        category: "handbook",
+        format: "PDF Modul",
+        size: "1.8 MB",
+        desc: "Penjelasan mendalam mengenai konversi skor mentah ke skala 310–677 dan deskriptor level CEFR.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-3",
+        title: "TOEFL® ITP Test Taker Handbook (ETS)",
+        category: "handbook",
+        format: "PDF Handbook",
+        size: "3.1 MB",
+        desc: "Buku panduan resmi peserta ujian TOEFL ITP berisi contoh soal resmi untuk ketiga bagian tes.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-4",
+        title: "Modul Strategi & Tips Cepat TOEFL ULES",
+        category: "handbook",
+        format: "PDF Handout",
+        size: "4.5 MB",
+        desc: "Rangkuman rumus praktis Structure, teknik skimming Reading, dan jebakan umum Listening.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+
+      // --- KATEGORI: E-BOOK & VOCABULARY ---
+      {
+        id: "res-5",
+        title: "Longman Preparation Course for the TOEFL Test",
+        category: "ebook",
+        format: "PDF + Audio",
+        size: "45 MB",
+        desc: "Buku referensi utama belajar TOEFL PBT/ITP per skill (Deborah Phillips) lengkap dengan latihan.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-6",
+        title: "TOEFL SECRET Book",
+        category: "ebook",
+        format: "PDF E-Book",
+        size: "6.2 MB",
+        desc: "Kumpulan pola soal yang paling sering diujikan beserta trik eliminasi jawaban salah secara cepat.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-7",
+        title: "Peterson's Master TOEFL Reading & Vocabulary",
+        category: "ebook",
+        format: "PDF E-Book",
+        size: "8.7 MB",
+        desc: "Panduan khusus menaklukkan bacaan akademik panjang dan memperkaya kosakata tingkat lanjut.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-8",
+        title: "TOEFL Grammar Guide (Elementary - Intermediate)",
+        category: "ebook",
+        format: "PDF E-Book",
+        size: "5.4 MB",
+        desc: "Latihan bertahap tata bahasa Inggris dari dasar hingga struktur kalimat majemuk TOEFL.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-9",
+        title: "400 Must-Have Words & 5000 TOEFL Words",
+        category: "ebook",
+        format: "PDF Vocab",
+        size: "3.9 MB",
+        desc: "Daftar kosakata wajib beserta sinonim dan konteks kalimat akademik untuk Section 1 dan Section 3.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+
+      // --- KATEGORI: SOAL & LEMBAR JAWABAN ---
+      {
+        id: "res-10",
+        title: "Paket Latihan TOEFL Full Test 1 & Audio",
+        category: "practice",
+        format: "ZIP / Drive Folder",
+        size: "38 MB",
+        desc: "Simulasi lengkap 140 soal (Listening, Structure, Reading) beserta file audio MP3 dan kunci jawaban.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-11",
+        title: "Paket Latihan TOEFL Full Test 2 & Pembahasan",
+        category: "practice",
+        format: "ZIP / Drive Folder",
+        size: "41 MB",
+        desc: "Paket simulasi kedua untuk mengukur peningkatan skor setelah mempelajari modul strategi.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-12",
+        title: "Lembar Jawaban Komputer (LJK) & Tabel Skor",
+        category: "practice",
+        format: "PDF Siap Cetak",
+        size: "1.1 MB",
+        desc: "Template lembar jawaban bulat (bubble sheet) untuk latihan simulasi mandiri di rumah.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+
+      // --- KATEGORI: APLIKASI PC & ANDROID ---
+      {
+        id: "res-13",
+        title: "Software Simulasi TOEFL ITP untuk PC / Laptop",
+        category: "app",
+        format: "Windows Installer",
+        size: "65 MB",
+        desc: "Aplikasi latihan interaktif berbasis komputer lengkap dengan timer otomatis dan skor langsung.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      },
+      {
+        id: "res-14",
+        title: "Aplikasi Latihan TOEFL Lengkap untuk Android",
+        category: "app",
+        format: "APK / Link Unduhan",
+        size: "28 MB",
+        desc: "Aplikasi latihan mobile untuk belajar Structure, Listening, dan Vocabulary kapan saja lewat HP.",
+        url: "#" // <-- TEMPEL LINK GOOGLE DRIVE DI SINI
+      }
+    ];
+
+    /**
+     * KONFIGURASI VIDEO TIPS YOUTUBE:
+     * Masukkan ID Video YouTube (contoh: untuk https://www.youtube.com/watch?v=dQw4w9WgXcQ, ID-nya adalah "dQw4w9WgXcQ")
+     * atau tempel link YouTube/Drive pada "externalUrl".
+     */
+    const ULES_VIDEOS_CONFIG = [
+      {
+        title: "Strategi Menaklukkan Listening Part A, B & C",
+        duration: "14:20",
+        tag: "Section 1 • Listening",
+        youtubeId: "", // Isi dengan ID video YouTube Anda jika ada, misal: "abc123xyz"
+        externalUrl: "#" // Atau tempel link Google Drive / YouTube di sini
+      },
+      {
+        title: "10 Pola Wajib Structure & Written Expression",
+        duration: "18:45",
+        tag: "Section 2 • Structure",
+        youtubeId: "",
+        externalUrl: "#"
+      },
+      {
+        title: "Teknik Skimming & Scanning Reading 55 Menit",
+        duration: "16:10",
+        tag: "Section 3 • Reading",
+        youtubeId: "",
+        externalUrl: "#"
+      }
+    ];
+  </script>
+
+  <!-- ==================== LOGIKA INTERAKTIF WEBSITE ==================== -->
+  <script>
+    // 1. DARK MODE TOGGLE
+    const themeToggle = document.getElementById('themeToggle');
+    if (localStorage.getItem('ules_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('ules_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+
+    // 2. TARGET SCORE PLANNER
+    const targetPlans = {
+      450: {
+        listening: "22 – 24 benar (Skor ~46)",
+        structure: "18 – 20 benar (Skor ~44)",
+        reading: "23 – 25 benar (Skor ~45)",
+        note: "Cocok untuk target awal / syarat kelulusan dasar beberapa program studi."
+      },
+      500: {
+        listening: "29 – 31 benar (Skor ~51)",
+        structure: "25 – 27 benar (Skor ~50)",
+        reading: "31 – 33 benar (Skor ~50)",
+        note: "Standar umum syarat yudisium S1, pendaftaran Pascasarjana (S2), dan seleksi CPNS/BUMN."
+      },
+      550: {
+        listening: "37 – 39 benar (Skor ~56)",
+        structure: "31 – 33 benar (Skor ~55)",
+        reading: "38 – 40 benar (Skor ~54)",
+        note: "Target kompetitif untuk beasiswa dalam/luar negeri (LPDP Afirmasi/Reguler) dan dosen."
+      },
+      600: {
+        listening: "44 – 46 benar (Skor ~61)",
+        structure: "36 – 38 benar (Skor ~60)",
+        reading: "44 – 46 benar (Skor ~60)",
+        note: "Level mahir (C1) untuk beasiswa internasional penuh dan program doktoral (S3)."
+      }
+    };
+
+    function setTargetPlan(score, btnEl) {
+      document.querySelectorAll('.target-btn').forEach(b => {
+        b.classList.remove('border-amber-400', 'bg-amber-500/20', 'text-amber-300');
+        b.classList.add('border-slate-700', 'bg-slate-800');
+      });
+      if (btnEl) {
+        btnEl.classList.remove('border-slate-700', 'bg-slate-800');
+        btnEl.classList.add('border-amber-400', 'bg-amber-500/20', 'text-amber-300');
+      }
+      const p = targetPlans[score];
+      document.getElementById('targetPlanResult').innerHTML = `
+        <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+          <span class="text-slate-400">Listening (50 soal)</span>
+          <span class="font-bold text-white">${p.listening}</span>
+        </div>
+        <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+          <span class="text-slate-400">Structure (40 soal)</span>
+          <span class="font-bold text-white">${p.structure}</span>
+        </div>
+        <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+          <span class="text-slate-400">Reading (50 soal)</span>
+          <span class="font-bold text-white">${p.reading}</span>
+        </div>
+        <p class="text-xs text-amber-300/90 pt-1">${p.note}</p>
+      `;
+    }
+    setTargetPlan(500);
+
+    // 3. MATERI & STRATEGI (3 PILLARS + PROGRESS TRACKER)
+    const pillarsData = {
+      listening: {
+        title: "Section 1: Listening Comprehension",
+        meta: "50 Soal • ± 35 Menit • Audio Diputar 1 Kali",
+        summary: "Menguji kemampuan memahami percakapan bahasa Inggris akademik dan situasi kampus dalam 3 bagian: Part A (30 Short Dialogues), Part B (2 Long Conversations), dan Part C (3 Academic Talks/Lectures).",
+        topics: [
+          { id: "lis-1", title: "Part A: Fokus pada Pembicara Kedua (Second Line)", desc: "Jawaban hampir selalu tersirat pada kalimat pembicara kedua. Hindari memilih jawaban yang bunyinya persis sama dengan audio (avoid similar sounds)." },
+          { id: "lis-2", title: "Part A: Idioms, Suggestions & Negative Expressions", desc: "Pahami makna kalimat negatif ganda (double negatives), ungkapan saran (Why not..., Let's...), dan idiom percakapan sehari-hari." },
+          { id: "lis-3", title: "Part B & C: Antisipasi Pertanyaan Sebelum Audio", desc: "Gunakan jeda waktu untuk membaca sekilas pilihan jawaban agar dapat menebak topik pembicaraan (siapa, di mana, dan topik utama)." }
+        ]
+      },
+      structure: {
+        title: "Section 2: Structure & Written Expression",
+        meta: "40 Soal • 25 Menit (± 37 Detik per Soal)",
+        summary: "Menguji penguasaan tata bahasa Inggris standar tertulis. Terdiri dari nomor 1–15 (Sentence Completion / melengkapi kalimat) dan nomor 16–40 (Error Identification / mencari kata yang salah).",
+        topics: [
+          { id: "str-1", title: "Subject-Verb Agreement & Appositives", desc: "Pastikan setiap klausa memiliki Subject dan Verb yang sesuai (tunggal/jamak). Jangan terkecoh oleh prepositional phrase atau appositive di antara Subject dan Verb." },
+          { id: "str-2", title: "Clauses: Adjective, Adverb & Noun Clauses", desc: "Kuasai penggunaan konektor (who, which, that, although, because, what) serta bentuk reduksi klausa (reduced clauses)." },
+          { id: "str-3", title: "Parallel Structure, Word Form & Word Choice", desc: "Pada soal nomor 16–40, periksa kesetaraan bentuk kata yang dihubungkan (and, but, or), ketepatan jenis kata (noun/verb/adj/adv), serta pasangan kata (make vs do, other vs another)." }
+        ]
+      },
+      reading: {
+        title: "Section 3: Reading Comprehension",
+        meta: "50 Soal • 55 Menit • 5 Teks Akademik",
+        summary: "Menguji kemampuan memahami teks non-teknis tingkat universitas (sejarah, sains, biografi, seni) sepanjang 250–400 kata per teks. Alokasi ideal: ± 10–11 menit per teks.",
+        topics: [
+          { id: "rea-1", title: "Skimming untuk Main Idea & Organization", desc: "Baca kalimat pertama (topic sentence) setiap paragraf dan kalimat terakhir untuk menangkap ide pokok tanpa harus menerjemahkan kata per kata." },
+          { id: "rea-2", title: "Scanning Kata Kunci (Stated & Unstated Details)", desc: "Baca pertanyaan terlebih dahulu, ambil kata kunci unik, lalu pindai lokasi kalimat tersebut di teks. Jawaban biasanya berada 1 kalimat sebelum atau sesudah kata kunci." },
+          { id: "rea-3", title: "Vocabulary in Context & Pronoun Referents", desc: "Untuk soal sinonim kata, masukkan pilihan jawaban ke dalam kalimat asli di bacaan untuk menguji kesesuaian makna konteksnya." }
+        ]
+      }
+    };
+
+    let completedTopics = JSON.parse(localStorage.getItem('ules_completed_topics') || '[]');
+
+    function updateProgressUI() {
+      const totalTopics = 9;
+      const pct = Math.round((completedTopics.length / totalTopics) * 100);
+      document.getElementById('progressPercent').textContent = pct + '%';
+      document.getElementById('progressBar').style.width = pct + '%';
+    }
+
+    function toggleTopicComplete(topicId) {
+      if (completedTopics.includes(topicId)) {
+        completedTopics = completedTopics.filter(id => id !== topicId);
+      } else {
+        completedTopics.push(topicId);
+      }
+      localStorage.setItem('ules_completed_topics', JSON.stringify(completedTopics));
+      updateProgressUI();
+      switchPillar(currentPillar);
+    }
+
+    let currentPillar = 'listening';
+    function switchPillar(key) {
+      currentPillar = key;
+      document.querySelectorAll('.pillar-tab').forEach(btn => {
+        btn.classList.remove('bg-blue-900', 'text-white');
+        btn.classList.add('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+      });
+      const activeBtn = document.getElementById('tab-' + key);
+      activeBtn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+      activeBtn.classList.add('bg-blue-900', 'text-white');
+
+      const data = pillarsData[key];
+      const topicsHtml = data.topics.map(t => {
+        const isDone = completedTopics.includes(t.id);
+        return `
+          <div class="p-4 rounded-xl border ${isDone ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-950/20' : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40'} flex items-start justify-between gap-4">
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">${t.title}</h4>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">${t.desc}</p>
+            </div>
+            <button onclick="toggleTopicComplete('${t.id}')" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-bold border transition ${isDone ? 'bg-emerald-600 border-emerald-600 text-white' : 'bg-white dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:border-emerald-500'}">
+              ${isDone ? '✓ Selesai' : 'Tandai Selesai'}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('pillarContent').innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <h3 class="text-xl font-extrabold text-slate-900 dark:text-white">${data.title}</h3>
+            <p class="text-xs font-bold text-blue-700 dark:text-blue-400 mt-0.5">${data.meta}</p>
+          </div>
+          <span class="text-xs text-slate-500">Klik "Tandai Selesai" untuk menyimpan progres belajar</span>
+        </div>
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">${data.summary}</p>
+        <div class="space-y-3">${topicsHtml}</div>
+      `;
+    }
+    switchPillar('listening');
+    updateProgressUI();
+
+    // 4. KALKULATOR KONVERSI SKOR ETS PBT/ITP
+    const tableListening = [24,25,26,27,28,29,30,31,32,32,33,35,37,38,39,41,41,42,43,44,45,45,46,47,47,48,48,49,49,50,51,51,52,52,53,54,54,55,56,57,57,58,59,60,61,62,63,65,66,67,68];
+    const tableStructure = [20,20,21,22,23,25,26,27,29,31,33,35,36,37,38,40,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,60,61,63,65,67,68];
+    const tableReading   = [21,22,23,23,24,25,26,27,28,28,29,30,31,32,34,35,36,37,38,39,40,41,42,43,43,44,45,46,46,47,48,48,49,50,51,52,52,53,54,54,55,56,57,58,59,60,61,63,65,66,67];
+
+    function calculateScore() {
+      const lRaw = parseInt(document.getElementById('rangeListening').value);
+      const sRaw = parseInt(document.getElementById('rangeStructure').value);
+      const rRaw = parseInt(document.getElementById('rangeReading').value);
+
+      const lConv = tableListening[lRaw];
+      const sConv = tableStructure[sRaw];
+      const rConv = tableReading[rRaw];
+
+      const total = Math.round(((lConv + sConv + rConv) / 3) * 10);
+
+      document.getElementById('valListening').textContent = lRaw;
+      document.getElementById('convListening').textContent = lConv;
+      document.getElementById('valStructure').textContent = sRaw;
+      document.getElementById('convStructure').textContent = sConv;
+      document.getElementById('valReading').textContent = rRaw;
+      document.getElementById('convReading').textContent = rConv;
+      document.getElementById('totalScoreDisplay').textContent = total;
+
+      let cefr = "Level CEFR: A2 (Elementary)";
+      let feedback = "Terus tingkatkan penguasaan tata bahasa dasar dan perbanyak latihan mendengarkan percakapan pendek.";
+      if (total >= 627) {
+        cefr = "Level CEFR: C1 (Advanced)";
+        feedback = "Luar biasa! Skor tingkat mahir yang memenuhi syarat hampir semua universitas dan beasiswa internasional.";
+      } else if (total >= 543) {
+        cefr = "Level CEFR: B2 (Upper-Intermediate)";
+        feedback = "Sangat baik! Skor ini sangat kompetitif untuk seleksi beasiswa (seperti LPDP) dan studi pascasarjana.";
+      } else if (total >= 460) {
+        cefr = "Level CEFR: B1 (Intermediate)";
+        feedback = "Bagus! Skor ini umumnya sudah memenuhi syarat kelulusan S1, seleksi CPNS, maupun BUMN.";
+      }
+      document.getElementById('cefrBadge').textContent = cefr;
+      document.getElementById('scoreFeedback').textContent = feedback;
+    }
+    calculateScore();
+
+    // 5. MINI QUIZ (STRUCTURE & WRITTEN EXPRESSION)
+    const quizQuestions = [
+      {
+        q: "The Amazon rainforest, _______ covers much of northwestern Brazil, is the largest tropical rainforest in the world.",
+        options: ["it", "which", "where", "who"],
+        answer: 1,
+        explanation: "Kalimat membutuhkan Relative Pronoun untuk benda/tempat sebagai subjek klausa penjelas (non-defining adjective clause), sehingga jawaban yang tepat adalah 'which'."
+      },
+      {
+        q: "Not only _______ produce oxygen, but they also absorb large amounts of carbon dioxide.",
+        options: ["trees", "do trees", "trees do", "are trees"],
+        answer: 1,
+        explanation: "Setelah ungkapan negatif 'Not only' di awal kalimat, terjadi inversi (auxiliary verb mendahului subjek). Karena kata kerja utamanya 'produce' (verb 1), gunakan 'do trees'."
+      },
+      {
+        q: "Identifikasi kata yang SALAH: 'Each of the [A] students in the laboratory [B] have to submit [C] their research report [D] before Friday.'",
+        options: ["[A] students", "[B] have to", "[C] their", "[D] before"],
+        answer: 1,
+        explanation: "Subjek utama kalimat adalah 'Each' (tunggal), bukan 'students'. Maka kata kerjanya harus tunggal: 'has to', bukan 'have to'."
+      },
+      {
+        q: "_______ the heavy rain, the outdoor graduation ceremony proceeded as scheduled.",
+        options: ["Although", "Despite", "Because", "However"],
+        answer: 1,
+        explanation: "'the heavy rain' adalah Noun Phrase (frasa benda), bukan klausa lengkap. Preposisi yang diikuti Noun Phrase untuk menyatakan pertentangan adalah 'Despite'."
+      },
+      {
+        q: "Identifikasi kata yang SALAH: 'The discovery of penicillin was one of the [A] most significant [B] medical [C] breakthrough in the twentieth [D] century.'",
+        options: ["[A] most significant", "[B] medical", "[C] breakthrough", "[D] century"],
+        answer: 2,
+        explanation: "Setelah frasa 'one of the + superlative', kata benda yang mengikuti harus berbentuk jamak (plural): 'breakthroughs'."
+      }
+    ];
+
+    let currentQuizIdx = 0;
+    let quizScore = 0;
+    let answeredCurrent = false;
+
+    function renderQuiz() {
+      const container = document.getElementById('quizContainer');
+      if (currentQuizIdx >= quizQuestions.length) {
+        container.innerHTML = `
+          <div class="text-center py-6 space-y-4">
+            <div class="w-14 h-14 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-600 mx-auto flex items-center justify-center font-extrabold text-xl">
+              ${quizScore}/${quizQuestions.length}
+            </div>
+            <h4 class="font-extrabold text-lg">Latihan Selesai!</h4>
+            <p class="text-sm text-slate-600 dark:text-slate-400">Anda menjawab benar ${quizScore} dari ${quizQuestions.length} soal latihan Structure.</p>
+            <button onclick="restartQuiz()" class="px-5 py-2.5 rounded-xl bg-blue-900 text-white text-xs font-bold hover:bg-blue-800 transition">Ulangi Latihan</button>
+          </div>
+        `;
+        document.getElementById('quizCounter').textContent = "Selesai";
+        return;
+      }
+
+      const item = quizQuestions[currentQuizIdx];
+      document.getElementById('quizCounter').textContent = `Soal ${currentQuizIdx + 1} / ${quizQuestions.length}`;
+      answeredCurrent = false;
+
+      const optionsHtml = item.options.map((opt, idx) => `
+        <button onclick="selectQuizOption(${idx})" id="qopt-${idx}" class="w-full text-left p-3.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-blue-500 text-sm font-medium transition flex items-center gap-3">
+          <span class="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65 + idx)}</span>
+          <span>${opt}</span>
+        </button>
+      `).join('');
+
+      container.innerHTML = `
+        <p class="text-sm sm:text-base font-semibold leading-relaxed text-slate-800 dark:text-slate-100">${item.q}</p>
+        <div class="space-y-2.5">${optionsHtml}</div>
+        <div id="quizExplanation" class="hidden p-4 rounded-xl bg-blue-50 dark:bg-blue-950/50 border border-blue-200 dark:border-blue-800 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></div>
+        <div class="flex justify-end pt-2">
+          <button id="nextQuizBtn" onclick="nextQuiz()" class="hidden px-5 py-2.5 rounded-xl bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold transition">
+            ${currentQuizIdx === quizQuestions.length - 1 ? 'Lihat Hasil →' : 'Soal Berikutnya →'}
+          </button>
+        </div>
+      `;
+    }
+
+    function selectQuizOption(selectedIdx) {
+      if (answeredCurrent) return;
+      answeredCurrent = true;
+      const item = quizQuestions[currentQuizIdx];
+      if (selectedIdx === item.answer) quizScore++;
+
+      item.options.forEach((_, idx) => {
+        const btn = document.getElementById(`qopt-${idx}`);
+        btn.disabled = true;
+        if (idx === item.answer) {
+          btn.classList.add('border-emerald-500', 'bg-emerald-50', 'dark:bg-emerald-950/40', 'text-emerald-800', 'dark:text-emerald-200');
+        } else if (idx === selectedIdx) {
+          btn.classList.add('border-rose-500', 'bg-rose-50', 'dark:bg-rose-950/40', 'text-rose-800', 'dark:text-rose-200');
+        }
+      });
+
+      const expBox = document.getElementById('quizExplanation');
+      expBox.innerHTML = `<strong>Pembahasan:</strong> ${item.explanation}`;
+      expBox.classList.remove('hidden');
+      document.getElementById('nextQuizBtn').classList.remove('hidden');
+    }
+
+    function nextQuiz() {
+      currentQuizIdx++;
+      renderQuiz();
+    }
+
+    function restartQuiz() {
+      currentQuizIdx = 0;
+      quizScore = 0;
+      renderQuiz();
+    }
+    renderQuiz();
+
+    // 6. VOCABULARY FLASHCARDS
+    const vocabList = [
+      { word: "Abundant", phonetic: "/əˈbʌndənt/ • Adjective", meaning: "Melimpah, berlimpah-ruah (Plentiful)", example: "The region has abundant natural resources." },
+      { word: "Deteriorate", phonetic: "/dɪˈtɪəriəreɪt/ • Verb", meaning: "Memburuk, merosot (Worsen, decline)", example: "Air quality began to deteriorate rapidly." },
+      { word: "Plausible", phonetic: "/ˈplɔːzəbl/ • Adjective", meaning: "Masuk akal, dapat dipercaya (Believable)", example: "She offered a plausible explanation for the delay." },
+      { word: "Scrutinize", phonetic: "/ˈskruːtənaɪz/ • Verb", meaning: "Memeriksa dengan teliti (Examine closely)", example: "Scientists scrutinized the experimental data." },
+      { word: "Ubiquitous", phonetic: "/juːˈbɪkwɪtəs/ • Adjective", meaning: "Ada di mana-mana (Omnipresent)", example: "Smartphones have become ubiquitous in modern life." },
+      { word: "Mitigate", phonetic: "/ˈmɪtɪɡeɪt/ • Verb", meaning: "Mengurangi dampak buruk, meringankan (Alleviate)", example: "New policies were introduced to mitigate climate risks." },
+      { word: "Subsequent", phonetic: "/ˈsʌbsɪkwənt/ • Adjective", meaning: "Berikutnya, yang terjadi kemudian (Following)", example: "Subsequent experiments confirmed the initial findings." },
+      { word: "Ambiguous", phonetic: "/æmˈbɪɡjuəs/ • Adjective", meaning: "Bermakna ganda, tidak jelas (Unclear, vague)", example: "The wording of the contract was deliberately ambiguous." }
+    ];
+
+    let cardIdx = 0;
+    let isFlipped = false;
+
+    function updateFlashcard() {
+      const c = vocabList[cardIdx];
+      document.getElementById('cardCounter').textContent = `${cardIdx + 1} / ${vocabList.length}`;
+      document.getElementById('fcWord').textContent = c.word;
+      document.getElementById('fcPhonetic').textContent = c.phonetic;
+      document.getElementById('fcMeaning').textContent = c.meaning;
+      document.getElementById('fcExample').textContent = `"${c.example}"`;
+      isFlipped = false;
+      document.getElementById('fcBack').classList.add('hidden');
+      document.getElementById('fcTag').textContent = "Klik Kartu untuk Arti";
+    }
+
+    function flipCard() {
+      isFlipped = !isFlipped;
+      const back = document.getElementById('fcBack');
+      if (isFlipped) {
+        back.classList.remove('hidden');
+        document.getElementById('fcTag').textContent = "Arti & Contoh Kalimat";
+      } else {
+        back.classList.add('hidden');
+        document.getElementById('fcTag').textContent = "Klik Kartu untuk Arti";
+      }
+    }
+
+    function nextCard() {
+      cardIdx = (cardIdx + 1) % vocabList.length;
+      updateFlashcard();
+    }
+
+    function prevCard() {
+      cardIdx = (cardIdx - 1 + vocabList.length) % vocabList.length;
+      updateFlashcard();
+    }
+    updateFlashcard();
+
+    // 7. RENDER RESOURCES FROM JSON
+    let activeCategory = 'all';
+
+    function setResourceCategory(cat, btnEl) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.classList.remove('bg-blue-900', 'text-white');
+        b.classList.add('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+      });
+      btnEl.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
+      btnEl.classList.add('bg-blue-900', 'text-white');
+      renderResources();
+    }
+
+    function renderResources() {
+      const query = document.getElementById('resourceSearch').value.toLowerCase();
+      const filtered = ULES_RESOURCES_CONFIG.filter(item => {
+        const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchQuery = item.title.toLowerCase().includes(query) || item.desc.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      const grid = document.getElementById('resourcesGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 text-sm">Materi yang Anda cari tidak ditemukan.</div>`;
+        return;
+      }
+
+      const badgeColors = {
+        handbook: "bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300",
+        ebook: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300",
+        practice: "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300",
+        app: "bg-purple-100 text-purple-800 dark:bg-purple-950 dark:text-purple-300"
+      };
+
+      grid.innerHTML = filtered.map(item => {
+        const hasLink = item.url && item.url !== "#";
+        return `
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 flex flex-col justify-between hover:shadow-md transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-md ${badgeColors[item.category] || 'bg-slate-100 text-slate-700'}">${item.format}</span>
+                <span class="text-xs text-slate-400 font-medium">${item.size}</span>
+              </div>
+              <h3 class="font-bold text-base text-slate-900 dark:text-white leading-snug">${item.title}</h3>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">${item.desc}</p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <a href="${item.url}" ${hasLink ? 'target="_blank" rel="noopener"' : 'onclick="alert(\'Link Google Drive untuk materi ini sedang diperbarui oleh Admin ULES.\'); return false;"'} class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl ${hasLink ? 'bg-blue-900 hover:bg-blue-800 text-white' : 'bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'} text-xs font-bold transition">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>Unduh Materi (Google Drive)</span>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+    renderResources();
+
+    // 8. RENDER VIDEOS FROM JSON
+    function renderVideos() {
+      const grid = document.getElementById('videosGrid');
+      grid.innerHTML = ULES_VIDEOS_CONFIG.map(v => {
+        const embedHtml = v.youtubeId
+          ? `<iframe class="w-full aspect-video rounded-t-2xl" src="https://www.youtube.com/embed/${v.youtubeId}" title="${v.title}" frameborder="0" allowfullscreen></iframe>`
+          : `<div class="w-full aspect-video rounded-t-2xl bg-gradient-to-br from-slate-800 to-blue-950 flex flex-col items-center justify-center text-white p-4 text-center">
+               <div class="w-12 h-12 rounded-full bg-white/15 flex items-center justify-center mb-2">
+                 <i data-lucide="play" class="w-6 h-6 text-amber-300"></i>
+               </div>
+               <span class="text-xs text-slate-300">Video Pembahasan ULES</span>
+             </div>`;
+
+        return `
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              ${embedHtml}
+              <div class="p-5">
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span class="font-bold text-blue-700 dark:text-blue-400">${v.tag}</span>
+                  <span>Durasi: ${v.duration}</span>
+                </div>
+                <h3 class="font-bold text-base text-slate-900 dark:text-white">${v.title}</h3>
+              </div>
+            </div>
+            ${!v.youtubeId ? `
+              <div class="px-5 pb-5">
+                <a href="${v.externalUrl}" ${v.externalUrl !== '#' ? 'target="_blank"' : 'onclick="alert(\'Link video sedang diperbarui oleh Admin ULES.\'); return false;"'} class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold transition">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  <span>Tonton Video</span>
+                </a>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+    renderVideos();
+
+    // Initialize Icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>
