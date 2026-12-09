@@ -6,6 +6,12 @@
   <title>TOEFL® ITP/PBT Prep Class — Universal London English School (ULES)</title>
   <meta name="description" content="Portal belajar mandiri, kalkulator skor, latihan soal, e-book, dan video strategi TOEFL ITP/PBT resmi dari Universal London English School (ULES) Palopo." />
   
+  <!-- Favicon & Ikon Tab Browser (Muncul di sebelah URL Website) -->
+  <link rel="icon" type="image/png" href="logoules.png" />
+  <link rel="shortcut icon" type="image/png" href="logoules.png" />
+  <link rel="apple-touch-icon" href="logoules.png" />
+  <meta property="og:image" content="https://toeflclass.dedibae.my.id/logoules.png" />
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Lucide Icons -->
@@ -72,10 +78,10 @@
   <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
-        <!-- Brand -->
-        <a href="#" class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-900 to-indigo-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
-            U
+        <!-- Brand dengan logoules.png -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-1 flex items-center justify-center shadow-sm overflow-hidden shrink-0 group-hover:scale-105 transition-transform">
+            <img src="logoules.png" alt="Logo Universal London English School (ULES)" class="w-full h-full object-contain" />
           </div>
           <div>
             <span class="font-extrabold text-slate-900 dark:text-white tracking-tight block leading-none">ULES TOEFL® PREP</span>
@@ -415,8 +421,13 @@
             </a>
           </div>
         </div>
-        <div class="lg:col-span-4 bg-slate-900/80 border border-slate-700/80 rounded-2xl p-5 text-xs text-slate-300 space-y-2.5">
-          <p class="font-bold text-white text-sm">Universal London English School (ULES)</p>
+        <div class="lg:col-span-4 bg-slate-900/80 border border-slate-700/80 rounded-2xl p-5 text-xs text-slate-300 space-y-3">
+          <div class="flex items-center gap-3 pb-2 border-b border-slate-800">
+            <div class="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+              <img src="logoules.png" alt="Logo ULES" class="w-full h-full object-contain" />
+            </div>
+            <p class="font-bold text-white text-sm leading-tight">Universal London English School (ULES)</p>
+          </div>
           <p class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i> Kota Palopo, Sulawesi Selatan, Indonesia</p>
           <p class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-amber-400 shrink-0"></i> ulesplp@gmail.com</p>
           <p class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-amber-400 shrink-0"></i> +62 852-5588-9883</p>
@@ -435,8 +446,11 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 Universal London English School (ULES) — <span class="text-slate-300 font-semibold">toeflclass.dedibae.my.id</span></p>
-      <p>TOEFL® and TOEFL ITP® are registered trademarks of ETS. This portal is an independent educational preparation resource by ULES.</p>
+      <div class="flex items-center gap-2.5">
+        <img src="logoules.png" alt="ULES" class="w-6 h-6 rounded bg-white p-0.5 object-contain" />
+        <p>© 2026 Universal London English School (ULES) — <span class="text-slate-300 font-semibold">toeflclass.dedibae.my.id</span></p>
+      </div>
+      <p>TOEFL® and TOEFL ITP® are registered trademarks of ETS. Independent educational preparation resource by ULES.</p>
     </div>
   </footer>
 
